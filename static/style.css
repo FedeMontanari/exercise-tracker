@@ -328,3 +328,12 @@ input[type=search] {
 .top-row .when input { padding-inline: 0.5rem; }
 .top-row .when input::-webkit-calendar-picker-indicator { margin-left: 0; padding: 0; }
 .top-row .check.toggle { gap: 0.4rem; padding: 0 0.6rem; }
+
+/* Export: messages and fallback from export.js (home-screen app only) */
+.export-status { display: flex; flex-direction: column; gap: 0.6rem; }
+.export-status p { margin: 0; }
+.export-status button { width: 100%; }
+.copy-link {
+  display: block; padding: 0.5rem; border-radius: 6px; background: var(--bg);
+  user-select: all; -webkit-user-select: all; word-break: break-all;
+}
